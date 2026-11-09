@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-05",
+  "checkedAt": "2026-11-09",
   "genres": [
     {
       "id": "house",
@@ -176,7 +176,7 @@
       "name": "Hardstyle",
       "source": "Hardstyle.com",
       "url": "https://hardstyle.com/en/charts?genre=hardstyle",
-      "asOf": "2026-11-05",
+      "asOf": "2026-11-09",
       "note": "Kontrollitud otse allikast. Automaatne pilveuuendus.",
       "tracks": [
         {
@@ -227,11 +227,11 @@
         },
         {
           "rank": 5,
-          "title": "Come As One",
-          "artist": "Brennan Heart, Jonathan Mendelsohn",
-          "url": "https://hardstyle.com/en/tracks/d5f55e04-e083-4aef-aa9e-54cfa7c4e4da/come-as-one",
+          "title": "In And Out of Love",
+          "artist": "Sound Rush, Armin van Buuren, Sharon den Adel",
+          "url": "https://hardstyle.com/en/tracks/4bdbb5e1-d17e-454d-b1a4-f2a2fa92ba1f/in-and-out-of-love",
           "released": null,
-          "newEntry": false
+          "newEntry": true
         }
       ]
     }
