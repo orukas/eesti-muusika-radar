@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-09",
+  "checkedAt": "2026-11-16",
   "genres": [
     {
       "id": "house",
@@ -176,11 +176,27 @@
       "name": "Hardstyle",
       "source": "Hardstyle.com",
       "url": "https://hardstyle.com/en/charts?genre=hardstyle",
-      "asOf": "2026-11-09",
+      "asOf": "2026-11-16",
       "note": "Kontrollitud otse allikast. Automaatne pilveuuendus.",
       "tracks": [
         {
           "rank": 1,
+          "title": "The Rebellion",
+          "artist": "Anderex",
+          "url": "https://hardstyle.com/en/tracks/e544234a-0208-42b8-bdce-5c6791b19e26/the-rebellion",
+          "released": null,
+          "newEntry": true
+        },
+        {
+          "rank": 2,
+          "title": "KICKPONG",
+          "artist": "The Saints, Mutilator",
+          "url": "https://hardstyle.com/en/tracks/9899c8b9-3461-4edf-83a0-0eb685cd0c5f/kickpong",
+          "released": null,
+          "newEntry": false
+        },
+        {
+          "rank": 3,
           "title": "Que Rico",
           "artist": "Galactixx, Zany",
           "url": "https://hardstyle.com/en/tracks/d5511e11-9f83-469b-a92c-34723d6eb50c/que-rico",
@@ -195,29 +211,6 @@
           }
         },
         {
-          "rank": 2,
-          "title": "KICKPONG",
-          "artist": "The Saints, Mutilator",
-          "url": "https://hardstyle.com/en/tracks/9899c8b9-3461-4edf-83a0-0eb685cd0c5f/kickpong",
-          "released": null,
-          "newEntry": false
-        },
-        {
-          "rank": 3,
-          "title": "This Feeling",
-          "artist": "Da Tweekaz, Rebelion",
-          "url": "https://hardstyle.com/en/tracks/2a8ba26b-7ce3-4f50-a991-0fd707084f4c/this-feeling",
-          "released": "2026-10-16",
-          "newEntry": false,
-          "spotify": {
-            "id": "6k7UlqkMHBhdcgbEqum62k",
-            "name": "This Feeling",
-            "artist": "Da Tweekaz, Rebelion",
-            "url": "https://open.spotify.com/track/6k7UlqkMHBhdcgbEqum62k?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=c47cf105-1d3d-4008-8e14-0668f4c44d6b",
-            "cover": "https://i.scdn.co/image/ab67616d00001e021ba3f80603aa763ecaa405e4"
-          }
-        },
-        {
           "rank": 4,
           "title": "GIVE IT TO ME",
           "artist": "Darren Styles, TOZA",
@@ -227,9 +220,9 @@
         },
         {
           "rank": 5,
-          "title": "In And Out of Love",
-          "artist": "Sound Rush, Armin van Buuren, Sharon den Adel",
-          "url": "https://hardstyle.com/en/tracks/4bdbb5e1-d17e-454d-b1a4-f2a2fa92ba1f/in-and-out-of-love",
+          "title": "Scratchmasters",
+          "artist": "The Smiler, Incult",
+          "url": "https://hardstyle.com/en/tracks/7c411067-052f-4967-86c4-63f05fa2fe2b/scratchmasters",
           "released": null,
           "newEntry": true
         }
