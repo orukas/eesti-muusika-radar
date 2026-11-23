@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-11-23",
   "genres": [
     {
       "id": "house",
@@ -176,47 +176,40 @@
       "name": "Hardstyle",
       "source": "Hardstyle.com",
       "url": "https://hardstyle.com/en/charts?genre=hardstyle",
-      "asOf": "2026-11-16",
+      "asOf": "2026-11-23",
       "note": "Kontrollitud otse allikast. Automaatne pilveuuendus.",
       "tracks": [
         {
           "rank": 1,
-          "title": "The Rebellion",
-          "artist": "Anderex",
-          "url": "https://hardstyle.com/en/tracks/e544234a-0208-42b8-bdce-5c6791b19e26/the-rebellion",
+          "title": "Love Is Not Enough",
+          "artist": "Project One, Headhunterz, Wildstylez",
+          "url": "https://hardstyle.com/en/tracks/2cb5cd25-3162-4ab4-943f-02a5dc91422d/love-is-not-enough",
           "released": null,
           "newEntry": true
         },
         {
           "rank": 2,
-          "title": "KICKPONG",
-          "artist": "The Saints, Mutilator",
-          "url": "https://hardstyle.com/en/tracks/9899c8b9-3461-4edf-83a0-0eb685cd0c5f/kickpong",
+          "title": "What Is This Called",
+          "artist": "The Saints, Resensed",
+          "url": "https://hardstyle.com/en/tracks/424d32a9-b140-4301-becf-1e58d0608554/what-is-this-called",
           "released": null,
-          "newEntry": false
+          "newEntry": true
         },
         {
           "rank": 3,
-          "title": "Que Rico",
-          "artist": "Galactixx, Zany",
-          "url": "https://hardstyle.com/en/tracks/d5511e11-9f83-469b-a92c-34723d6eb50c/que-rico",
-          "released": "2026-10-15",
-          "newEntry": false,
-          "spotify": {
-            "id": "0S51t2Lz2wwwiy2J9MRAmx",
-            "name": "Que Rico",
-            "artist": "Galactixx, Zany",
-            "url": "https://open.spotify.com/track/0S51t2Lz2wwwiy2J9MRAmx?utm_source=openai&utm_medium=chatgpt&go=1&nap_web=1&request_id=b6cce9ff-4c83-4ec2-9c72-99a95b149557",
-            "cover": "https://i.scdn.co/image/ab67616d00001e02edb7d6b15f7a7853694b74f7"
-          }
+          "title": "The Rebellion",
+          "artist": "Anderex",
+          "url": "https://hardstyle.com/en/tracks/e544234a-0208-42b8-bdce-5c6791b19e26/the-rebellion",
+          "released": null,
+          "newEntry": false
         },
         {
           "rank": 4,
-          "title": "GIVE IT TO ME",
-          "artist": "Darren Styles, TOZA",
-          "url": "https://hardstyle.com/en/tracks/cb8e1696-a402-4e74-b3a0-932c759e74ad/give-it-to-me",
+          "title": "SLEEP LESS",
+          "artist": "Rebelion, The Dark Horror",
+          "url": "https://hardstyle.com/en/tracks/c1066bcf-6901-4ed0-9a92-a31f3c308cf4/sleep-less",
           "released": null,
-          "newEntry": false
+          "newEntry": true
         },
         {
           "rank": 5,
@@ -224,7 +217,7 @@
           "artist": "The Smiler, Incult",
           "url": "https://hardstyle.com/en/tracks/7c411067-052f-4967-86c4-63f05fa2fe2b/scratchmasters",
           "released": null,
-          "newEntry": true
+          "newEntry": false
         }
       ]
     }
