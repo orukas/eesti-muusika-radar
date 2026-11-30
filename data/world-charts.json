@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-23",
+  "checkedAt": "2026-11-30",
   "genres": [
     {
       "id": "house",
@@ -176,27 +176,35 @@
       "name": "Hardstyle",
       "source": "Hardstyle.com",
       "url": "https://hardstyle.com/en/charts?genre=hardstyle",
-      "asOf": "2026-11-23",
+      "asOf": "2026-11-30",
       "note": "Kontrollitud otse allikast. Automaatne pilveuuendus.",
       "tracks": [
         {
           "rank": 1,
-          "title": "Love Is Not Enough",
-          "artist": "Project One, Headhunterz, Wildstylez",
-          "url": "https://hardstyle.com/en/tracks/2cb5cd25-3162-4ab4-943f-02a5dc91422d/love-is-not-enough",
-          "released": null,
-          "newEntry": true
-        },
-        {
-          "rank": 2,
           "title": "What Is This Called",
           "artist": "The Saints, Resensed",
           "url": "https://hardstyle.com/en/tracks/424d32a9-b140-4301-becf-1e58d0608554/what-is-this-called",
           "released": null,
-          "newEntry": true
+          "newEntry": false
+        },
+        {
+          "rank": 2,
+          "title": "Love Is Not Enough",
+          "artist": "Project One, Headhunterz, Wildstylez",
+          "url": "https://hardstyle.com/en/tracks/2cb5cd25-3162-4ab4-943f-02a5dc91422d/love-is-not-enough",
+          "released": null,
+          "newEntry": false
         },
         {
           "rank": 3,
+          "title": "BLOW IT UP (USH Remix)",
+          "artist": "Vieze Asbak, Kruelty",
+          "url": "https://hardstyle.com/en/tracks/5f862e42-35f8-4347-a61a-b983ac0b01d8/blow-it-up-ush-remix",
+          "released": null,
+          "newEntry": true
+        },
+        {
+          "rank": 4,
           "title": "The Rebellion",
           "artist": "Anderex",
           "url": "https://hardstyle.com/en/tracks/e544234a-0208-42b8-bdce-5c6791b19e26/the-rebellion",
@@ -204,20 +212,12 @@
           "newEntry": false
         },
         {
-          "rank": 4,
-          "title": "SLEEP LESS",
-          "artist": "Rebelion, The Dark Horror",
-          "url": "https://hardstyle.com/en/tracks/c1066bcf-6901-4ed0-9a92-a31f3c308cf4/sleep-less",
+          "rank": 5,
+          "title": "I CHOOSE U",
+          "artist": "Dual Damage, TOZA",
+          "url": "https://hardstyle.com/en/tracks/d8e5c365-eee4-4eb2-a48d-42e80d7b89df/i-choose-u",
           "released": null,
           "newEntry": true
-        },
-        {
-          "rank": 5,
-          "title": "Scratchmasters",
-          "artist": "The Smiler, Incult",
-          "url": "https://hardstyle.com/en/tracks/7c411067-052f-4967-86c4-63f05fa2fe2b/scratchmasters",
-          "released": null,
-          "newEntry": false
         }
       ]
     }
