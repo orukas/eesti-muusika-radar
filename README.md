@@ -10,7 +10,7 @@ Local project: `D:\AI\eesti-muusika-radar`. The GitHub account/URL remains `oruk
 
 GitHub Actions runs the free public-repository workflow on Mondays at approximately 09:00 Europe/Tallinn (GitHub may delay scheduled runs). No local computer, paid API or AI subscription is needed. Standard ubuntu-latest runners only; private repositories are explicitly skipped. Manual runs are available in Actions > Weekly music and Pages > Run workflow. Each source updates independently; blocked sources retain their verified date and tracks. Beatport currently returns HTTP 403, so those snapshots remain unchanged until the source becomes accessible. See data/update-status.json and the workflow summary for per-source results.
 
-For each genre preserve `id`, `name`, `source`, `url`, `asOf`, `note`, and `tracks`. Track fields: `rank`, `title`, `artist`, `released` (YYYY-MM-DD or null), `url`, `newEntry` (boolean, or null for the initial baseline). Only set `newEntry` when absent from the previous verified TOP 5, using title + artist + mix to identify the track. This means new to the displayed TOP 5, not newly released or new to the full TOP 100. Use source track URLs when verified; otherwise link to the genre chart. Never guess release dates. Preserve the actual source date on failures or cached results. `checkedAt` records the attempt date, not data freshness.
+For each genre preserve `id`, `name`, `source`, `url`, `asOf`, `note`, and `tracks`. Track fields: `rank`, `title`, `artist`, `released` (YYYY-MM-DD or null), `url`, `newEntry` (boolean, or null for the initial baseline). Only set `newEntry` when absent from the previous verified chart, using title + artist + mix to identify the track. This means new to the stored chart, not newly released or new to the full TOP 100. Use source track URLs when verified; otherwise link to the genre chart. Never guess release dates. Preserve the actual source date on failures or cached results. `checkedAt` records the attempt date, not data freshness.
 
 Before replacing a snapshot, archive it to `data/archive/YYYY-MM-DD.json` (do not overwrite an existing archive). Keep first-party source evidence and source-specific notes accurate. If any source is blocked, retain that genre, update the note, and report the limitation without fabricating tracks. Refresh verified sources independently.
 
@@ -20,7 +20,7 @@ Run `node --check world-charts.js`, validate JSON structure, inspect `git diff -
 
 ## Listening layout and MuusikaPlaneet
 
-The page is now listening-first: two discovery panels, genre buttons with one TOP 5 visible, then source links. `styles.css` contains responsive layout and `app.js` owns the shared lazy-loaded track player. The first Spotify playlist is independent; only one additional track iframe is mounted at a time.
+The page is now listening-first: two discovery panels, genre buttons with one TOP 20/50/100 visible, then source links. `styles.css` contains responsive layout and `app.js` owns the shared lazy-loaded track player. The first Spotify playlist is independent; only one additional track iframe is mounted at a time.
 
 Run `node scripts/update-estonian.mjs` to refresh all three verified 2026 MuusikaPlaneet period pages and RSS headlines. It writes `data/estonian-releases.json` and `data/news.json`. Date-based quarter filtering occurs in the browser. The source periods are four-month groups, not calendar quarters. A failed period fetch/parse must not replace the previous release snapshot. Do not change the year/source URLs automatically without checking next year's pages.
 
