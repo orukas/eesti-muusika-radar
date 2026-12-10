@@ -1,7 +1,8 @@
 {
   "year": 2026,
-  "checkedAt": "2026-12-10T07:22:11.717Z",
+  "checkedAt": "2026-12-10T07:28:32.887Z",
   "sources": [
+    "https://muusikaplaneet.ee/muusika-2026/",
     "https://muusikaplaneet.ee/muusika-2026/",
     "https://muusikaplaneet.ee/muusika2026/",
     "https://muusikaplaneet.ee/muusika2026/osa2/",
@@ -18640,7 +18641,7 @@
   ],
   "freshness": {
     "latestRelease": "2026-12-04",
-    "newTracks": 409,
+    "newTracks": 0,
     "ageDays": 6,
     "stale": false
   }
