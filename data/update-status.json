@@ -1,9 +1,16 @@
 {
-  "checkedAt": "2026-12-07T20:39:21.205Z",
+  "checkedAt": "2026-12-10T07:22:13.269Z",
   "results": [
     {
       "source": "MuusikaPlaneet",
-      "ok": true
+      "ok": true,
+      "fetchOk": true,
+      "freshness": {
+        "latestRelease": "2026-12-04",
+        "newTracks": 409,
+        "ageDays": 6,
+        "stale": false
+      }
     },
     {
       "source": "House",
