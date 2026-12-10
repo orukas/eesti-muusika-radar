@@ -31,3 +31,9 @@ Checks: `node --check app.js`, `node --check world-charts.js`, `node --test scri
 ## Cloud updater
 
 Run `node scripts/update-all.mjs` and `node --test scripts/*.test.mjs`. No dependencies or paid credentials are required. New chart entries without an exact previously verified Spotify match link to the official source; no guessed player IDs are added. Drum & Bass is a curator-maintained Spotify embed. The 2026 MuusikaPlaneet source configuration needs review at year rollover. GitHub can disable public repository schedules after 60 days without repository activity; check Actions if updates stop. Failed sources produce workflow warnings; if all sources fail the run fails and no deployment occurs.
+
+## P1 data reliability (December 2026)
+
+The current-year MuusikaPlaneet calendar at /muusika-YYYY/ is verified by its embedded year metadata. Months use the calendar's public read-only AJAX action; each returned month is parsed and validated before the existing snapshot is replaced. Prior-year tracks remain available via the year selector. A missing new-year page retains previous data and reports a failure. The update status includes the latest release, new track count and age; more than 14 days without a release is flagged separately from fetch success.
+
+Beatport HTTP 403 is not bypassed. Stale House/Deep house panels offer separately labelled Traxsource links, not replacement Beatport rankings. Traxsource also returned an access challenge during direct automated testing. For automatic Beatport recovery, request authorized API access: https://support.beatport.com/hc/en-us/articles/56071880268820-How-to-Apply-for-Beatport-API-Access . Do not store credentials in public files.
