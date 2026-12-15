@@ -1,16 +1,17 @@
 {
-  "checkedAt": "2026-12-10T07:44:58.432Z",
+  "checkedAt": "2026-12-15T03:23:55.029Z",
   "results": [
     {
       "source": "MuusikaPlaneet",
-      "ok": true,
-      "fetchOk": true,
+      "ok": false,
+      "fetchOk": false,
       "freshness": {
         "latestRelease": "2026-12-04",
         "newTracks": 0,
         "ageDays": 6,
         "stale": false
-      }
+      },
+      "error": "Fetch or parsing failed; previous data retained"
     },
     {
       "source": "House",
