@@ -48,7 +48,7 @@ jobs:
           node --test scripts/*.test.mjs
       - name: Refresh public music sources
         if: steps.gate.outputs.run == 'true' && github.event_name != 'push'
-        run: node scripts/update-all.mjs
+        run: node scripts/update-all.mjs --publish-status
       - name: Save checked snapshots
         if: steps.gate.outputs.run == 'true' && github.event_name != 'push'
         run: |
@@ -75,3 +75,6 @@ jobs:
       - uses: actions/deploy-pages@v4
         if: steps.gate.outputs.run == 'true'
         id: deployment
+      - name: Report total source failure after publishing retained snapshots
+        if: steps.gate.outputs.run == 'true' && github.event_name != 'push'
+        run: node --input-type=module -e "import fs from 'node:fs'; if(JSON.parse(fs.readFileSync('data/update-status.json')).allSourcesFailed) process.exitCode=1"
