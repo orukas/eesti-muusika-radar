@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28",
+  "checkedAt": "2026-12-29",
   "genres": [
     {
       "id": "house",
@@ -176,7 +176,7 @@
       "name": "Hardstyle",
       "source": "Hardstyle.com",
       "url": "https://hardstyle.com/en/charts?genre=hardstyle",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "note": "Kontrollitud otse allikast. Automaatne pilveuuendus.",
       "tracks": [
         {
@@ -231,22 +231,22 @@
         },
         {
           "rank": 6,
-          "title": "Losing Gravity",
-          "artist": "Da Tweekaz",
-          "url": "https://hardstyle.com/en/tracks/40d6c91f-745c-4a4e-8290-0394b89175f9/losing-gravity",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 7,
           "title": "Love Is Not Enough",
           "artist": "Project One, Headhunterz, Wildstylez",
           "url": "https://hardstyle.com/en/tracks/2cb5cd25-3162-4ab4-943f-02a5dc91422d/love-is-not-enough",
           "released": null,
           "genre": "Hardstyle",
           "mix": null,
+          "newEntry": false
+        },
+        {
+          "rank": 7,
+          "title": "Losing Gravity",
+          "artist": "Da Tweekaz",
+          "url": "https://hardstyle.com/en/tracks/40d6c91f-745c-4a4e-8290-0394b89175f9/losing-gravity",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
           "newEntry": false
         },
         {
@@ -261,6 +261,16 @@
         },
         {
           "rank": 9,
+          "title": "Linge Culum",
+          "artist": "Serzo, Cryex, D-Charged",
+          "url": "https://hardstyle.com/en/tracks/00391cc1-e3a6-4297-9f9e-981eae310221/linge-culum",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 10,
           "title": "I CHOOSE U",
           "artist": "Dual Damage, TOZA",
           "url": "https://hardstyle.com/en/tracks/d8e5c365-eee4-4eb2-a48d-42e80d7b89df/i-choose-u",
@@ -270,27 +280,7 @@
           "newEntry": false
         },
         {
-          "rank": 10,
-          "title": "PSYCHEDELICS (REACTIVATED)",
-          "artist": "Mutilator",
-          "url": "https://hardstyle.com/en/tracks/774fcf3c-8772-4ec4-a129-c35021fbe28a/psychedelics-reactivated",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
           "rank": 11,
-          "title": "The Third Tale",
-          "artist": "Mortis, Acidz",
-          "url": "https://hardstyle.com/en/tracks/eea3788c-6b8b-482f-97ac-c0e2a0347b7b/the-third-tale",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Original Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 12,
           "title": "MEMORIES",
           "artist": "Adjuzt, Bmberjck",
           "url": "https://hardstyle.com/en/tracks/b7111447-145f-4c24-a273-3170a62cd44e/memories",
@@ -300,37 +290,27 @@
           "newEntry": false
         },
         {
-          "rank": 13,
-          "title": "Linge Culum",
-          "artist": "Serzo, Cryex, D-Charged",
-          "url": "https://hardstyle.com/en/tracks/00391cc1-e3a6-4297-9f9e-981eae310221/linge-culum",
+          "rank": 12,
+          "title": "PSYCHEDELICS (REACTIVATED)",
+          "artist": "Mutilator",
+          "url": "https://hardstyle.com/en/tracks/774fcf3c-8772-4ec4-a129-c35021fbe28a/psychedelics-reactivated",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
-          "newEntry": true
+          "newEntry": false
+        },
+        {
+          "rank": 13,
+          "title": "The Third Tale",
+          "artist": "Mortis, Acidz",
+          "url": "https://hardstyle.com/en/tracks/eea3788c-6b8b-482f-97ac-c0e2a0347b7b/the-third-tale",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Original Mix",
+          "newEntry": false
         },
         {
           "rank": 14,
-          "title": "EXECUTED",
-          "artist": "Revelation",
-          "url": "https://hardstyle.com/en/tracks/744035da-207d-42c8-a47e-304d97a79a50/executed",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 15,
-          "title": "HARD MUSIC",
-          "artist": "Cardination, Mortis",
-          "url": "https://hardstyle.com/en/tracks/995f155d-202f-4a67-92ef-b44cf7001b94/hard-music",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 16,
           "title": "Last December",
           "artist": "Phuture Noize, B-Front",
           "url": "https://hardstyle.com/en/tracks/0df488f5-d353-4b38-9b69-4fc709ed09a7/last-december",
@@ -340,10 +320,30 @@
           "newEntry": false
         },
         {
-          "rank": 17,
+          "rank": 15,
           "title": "Fireman",
           "artist": "The Straikerz, Villain",
           "url": "https://hardstyle.com/en/tracks/387c771b-c40b-4dd2-a9fd-7d5fe64ff48a/fireman",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 16,
+          "title": "HARD MUSIC",
+          "artist": "Cardination, Mortis",
+          "url": "https://hardstyle.com/en/tracks/995f155d-202f-4a67-92ef-b44cf7001b94/hard-music",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 17,
+          "title": "EXECUTED",
+          "artist": "Revelation",
+          "url": "https://hardstyle.com/en/tracks/744035da-207d-42c8-a47e-304d97a79a50/executed",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -361,12 +361,12 @@
         },
         {
           "rank": 19,
-          "title": "Safe For Now",
-          "artist": "Damaxy, Dark Entities, Khayto",
-          "url": "https://hardstyle.com/en/tracks/80b41275-fa61-4edb-aaf1-edad7643a96c/safe-for-now",
+          "title": "Thunder",
+          "artist": "Unresolved",
+          "url": "https://hardstyle.com/en/tracks/315e14d6-3e69-45e5-a3cc-b5146d00002d/thunder",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Khayto Remix",
+          "mix": "Extended Mix",
           "newEntry": false
         },
         {
@@ -377,46 +377,46 @@
           "released": null,
           "genre": "Hardstyle",
           "mix": "Original Mix",
-          "newEntry": true
+          "newEntry": false
         },
         {
           "rank": 21,
-          "title": "THE_INFECTION",
-          "artist": "Vasto",
-          "url": "https://hardstyle.com/en/tracks/5732cf23-e9f4-4142-b6eb-af56ee2ebf62/the-infection",
+          "title": "Safe For Now",
+          "artist": "Damaxy, Dark Entities, Khayto",
+          "url": "https://hardstyle.com/en/tracks/80b41275-fa61-4edb-aaf1-edad7643a96c/safe-for-now",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Original Mix",
-          "newEntry": true
+          "mix": "Khayto Remix",
+          "newEntry": false
         },
         {
           "rank": 22,
-          "title": "BREAK_THE_MACHINE",
-          "artist": "Vasto",
-          "url": "https://hardstyle.com/en/tracks/cd9a9de5-1f78-4a34-a7c6-4bab234e40e0/break-the-machine",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Original Mix",
-          "newEntry": true
-        },
-        {
-          "rank": 23,
-          "title": "Thunder",
-          "artist": "Unresolved",
-          "url": "https://hardstyle.com/en/tracks/315e14d6-3e69-45e5-a3cc-b5146d00002d/thunder",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": true
-        },
-        {
-          "rank": 24,
           "title": "SLEEP LESS",
           "artist": "Rebelion, The Dark Horror",
           "url": "https://hardstyle.com/en/tracks/c1066bcf-6901-4ed0-9a92-a31f3c308cf4/sleep-less",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 23,
+          "title": "THE_INFECTION",
+          "artist": "Vasto",
+          "url": "https://hardstyle.com/en/tracks/5732cf23-e9f4-4142-b6eb-af56ee2ebf62/the-infection",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Original Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 24,
+          "title": "BREAK_THE_MACHINE",
+          "artist": "Vasto",
+          "url": "https://hardstyle.com/en/tracks/cd9a9de5-1f78-4a34-a7c6-4bab234e40e0/break-the-machine",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Original Mix",
           "newEntry": false
         },
         {
@@ -431,9 +431,9 @@
         },
         {
           "rank": 26,
-          "title": "Warbound Protocol (Bloodline 2027 OST)",
-          "artist": "Unresolved, MC Flo",
-          "url": "https://hardstyle.com/en/tracks/c4275924-6a28-4b3a-ba64-6adf83db0755/warbound-protocol-bloodline-2027-ost",
+          "title": "Lose Control (Rock It)",
+          "artist": "Resensed",
+          "url": "https://hardstyle.com/en/tracks/ccaac5a8-c5bf-41af-9cf1-b7b5881805f7/lose-control-rock-it",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -451,9 +451,9 @@
         },
         {
           "rank": 28,
-          "title": "EVASIVE",
-          "artist": "Revelation",
-          "url": "https://hardstyle.com/en/tracks/a78f9347-94bd-46cf-9772-2eb2bc10848f/evasive",
+          "title": "Warbound Protocol (Bloodline 2027 OST)",
+          "artist": "Unresolved, MC Flo",
+          "url": "https://hardstyle.com/en/tracks/c4275924-6a28-4b3a-ba64-6adf83db0755/warbound-protocol-bloodline-2027-ost",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -461,9 +461,9 @@
         },
         {
           "rank": 29,
-          "title": "The Raptor",
-          "artist": "Damaxy, KEMAL",
-          "url": "https://hardstyle.com/en/tracks/6ea72cd9-ebfb-4e72-894c-585c2ab86521/the-raptor",
+          "title": "FIRE (REACTIVATED)",
+          "artist": "Mutilator",
+          "url": "https://hardstyle.com/en/tracks/9169d907-0128-4919-be2d-dd8fc09ebecb/fire-reactivated",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -487,10 +487,20 @@
           "released": null,
           "genre": "Hardstyle",
           "mix": "Original Mix",
-          "newEntry": true
+          "newEntry": false
         },
         {
           "rank": 32,
+          "title": "EVASIVE",
+          "artist": "Revelation",
+          "url": "https://hardstyle.com/en/tracks/a78f9347-94bd-46cf-9772-2eb2bc10848f/evasive",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 33,
           "title": "IN YOUR FACE",
           "artist": "Revelation",
           "url": "https://hardstyle.com/en/tracks/5ec7cfe4-d153-490a-81ff-a911841c4134/in-your-face",
@@ -500,17 +510,17 @@
           "newEntry": false
         },
         {
-          "rank": 33,
-          "title": "FIRE (REACTIVATED)",
-          "artist": "Mutilator",
-          "url": "https://hardstyle.com/en/tracks/9169d907-0128-4919-be2d-dd8fc09ebecb/fire-reactivated",
+          "rank": 34,
+          "title": "Old Habits",
+          "artist": "Bassbrain",
+          "url": "https://hardstyle.com/en/tracks/52c6f2fb-955c-42cb-9234-fd819c68df7f/old-habits",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
-          "newEntry": false
+          "newEntry": true
         },
         {
-          "rank": 34,
+          "rank": 35,
           "title": "WANNA KNOW 3.0",
           "artist": "Revelation",
           "url": "https://hardstyle.com/en/tracks/2ecf7200-218d-445b-a73a-61e2fd891e4f/wanna-know-3-0",
@@ -520,7 +530,7 @@
           "newEntry": false
         },
         {
-          "rank": 35,
+          "rank": 36,
           "title": "TAKE MY HAND",
           "artist": "The Straikerz",
           "url": "https://hardstyle.com/en/tracks/61e00f33-f23f-4800-9031-366ed92c800a/take-my-hand",
@@ -530,24 +540,14 @@
           "newEntry": false
         },
         {
-          "rank": 36,
-          "title": "Lose Control (Rock It)",
-          "artist": "Resensed",
-          "url": "https://hardstyle.com/en/tracks/ccaac5a8-c5bf-41af-9cf1-b7b5881805f7/lose-control-rock-it",
+          "rank": 37,
+          "title": "Always Us",
+          "artist": "Noiseshock, Sylence",
+          "url": "https://hardstyle.com/en/tracks/86bf8f36-624f-4272-a9ff-febaa27a4966/always-us",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
-          "newEntry": true
-        },
-        {
-          "rank": 37,
-          "title": "Lost",
-          "artist": "The Smiler",
-          "url": "https://hardstyle.com/en/tracks/47f85abe-0879-4630-b8f0-ac76df0271c8/lost",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Original Mix",
-          "newEntry": true
+          "newEntry": false
         },
         {
           "rank": 38,
@@ -571,26 +571,36 @@
         },
         {
           "rank": 40,
-          "title": "Always Us",
-          "artist": "Noiseshock, Sylence",
-          "url": "https://hardstyle.com/en/tracks/86bf8f36-624f-4272-a9ff-febaa27a4966/always-us",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": true
-        },
-        {
-          "rank": 41,
-          "title": "Keepin&#039; It Real",
-          "artist": "Deepack, Element",
-          "url": "https://hardstyle.com/en/tracks/c8c5ddc4-176a-430f-8fd6-e40107b6768d/keepin-it-real",
+          "title": "Lost",
+          "artist": "The Smiler",
+          "url": "https://hardstyle.com/en/tracks/47f85abe-0879-4630-b8f0-ac76df0271c8/lost",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Original Mix",
           "newEntry": false
         },
         {
+          "rank": 41,
+          "title": "Step Into The Rave",
+          "artist": "Detailed",
+          "url": "https://hardstyle.com/en/tracks/19206061-4171-47e2-91ca-ecdd3a5c0adc/step-into-the-rave",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
           "rank": 42,
+          "title": "The Raptor",
+          "artist": "Damaxy, KEMAL",
+          "url": "https://hardstyle.com/en/tracks/6ea72cd9-ebfb-4e72-894c-585c2ab86521/the-raptor",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 43,
           "title": "Milano",
           "artist": "Devin Wild, The Purge",
           "url": "https://hardstyle.com/en/tracks/0e9aaf70-33ca-40a2-b108-2a9c4b2338a1/milano",
@@ -600,30 +610,20 @@
           "newEntry": false
         },
         {
-          "rank": 43,
-          "title": "Still nr.1 (Brennan Heart Remix)",
-          "artist": "Neophyte, Tha Playah",
-          "url": "https://hardstyle.com/en/tracks/e36a4447-1045-4c3a-b655-724e7a2e4ba3/still-nr-1",
+          "rank": 44,
+          "title": "Keepin&#039; It Real",
+          "artist": "Deepack, Element",
+          "url": "https://hardstyle.com/en/tracks/c8c5ddc4-176a-430f-8fd6-e40107b6768d/keepin-it-real",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Brennan Heart Remix",
+          "mix": "Original Mix",
           "newEntry": false
         },
         {
-          "rank": 44,
+          "rank": 45,
           "title": "BULLYING (Infernal Edit)",
           "artist": "Sanctuary",
           "url": "https://hardstyle.com/en/tracks/7a6f6d05-69b8-4726-aa24-aa3208862c26/bullying-infernal-edit",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": true
-        },
-        {
-          "rank": 45,
-          "title": "Up All Night",
-          "artist": "Detailed",
-          "url": "https://hardstyle.com/en/tracks/16654384-5d46-4ec4-817d-48056c54f7a5/up-all-night",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -637,13 +637,13 @@
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
-          "newEntry": true
+          "newEntry": false
         },
         {
           "rank": 47,
-          "title": "Step Into The Rave",
-          "artist": "Detailed",
-          "url": "https://hardstyle.com/en/tracks/19206061-4171-47e2-91ca-ecdd3a5c0adc/step-into-the-rave",
+          "title": "AMPLIFICATION",
+          "artist": "Revelation",
+          "url": "https://hardstyle.com/en/tracks/950a9b6a-ff6d-4aef-9924-220b791b4d55/amplification",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -651,19 +651,19 @@
         },
         {
           "rank": 48,
-          "title": "ALONE",
-          "artist": "Dejection",
-          "url": "https://hardstyle.com/en/tracks/ff5f2bdb-f501-4e95-823f-7ff79fce123b/alone",
+          "title": "Still nr.1 (Brennan Heart Remix)",
+          "artist": "Neophyte, Tha Playah",
+          "url": "https://hardstyle.com/en/tracks/e36a4447-1045-4c3a-b655-724e7a2e4ba3/still-nr-1",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Extended Mix",
+          "mix": "Brennan Heart Remix",
           "newEntry": false
         },
         {
           "rank": 49,
-          "title": "AMPLIFICATION",
-          "artist": "Revelation",
-          "url": "https://hardstyle.com/en/tracks/950a9b6a-ff6d-4aef-9924-220b791b4d55/amplification",
+          "title": "Keep Playing",
+          "artist": "Detailed",
+          "url": "https://hardstyle.com/en/tracks/70693e25-bdcc-4e81-bd2b-42586ebf20ba/keep-playing",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -681,6 +681,26 @@
         },
         {
           "rank": 51,
+          "title": "ALONE",
+          "artist": "Dejection",
+          "url": "https://hardstyle.com/en/tracks/ff5f2bdb-f501-4e95-823f-7ff79fce123b/alone",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 52,
+          "title": "Up All Night",
+          "artist": "Detailed",
+          "url": "https://hardstyle.com/en/tracks/16654384-5d46-4ec4-817d-48056c54f7a5/up-all-night",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 53,
           "title": "We Are Alive",
           "artist": "Jay Reeve, Noiseshock",
           "url": "https://hardstyle.com/en/tracks/52fe443c-78cd-46b0-bd4c-4bb32662a35d/we-are-alive",
@@ -690,47 +710,7 @@
           "newEntry": false
         },
         {
-          "rank": 52,
-          "title": "RUNNIN&#039;",
-          "artist": "Revelation",
-          "url": "https://hardstyle.com/en/tracks/ee154f4d-da75-4456-8777-612d11755232/runnin",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 53,
-          "title": "The Power Is Ours",
-          "artist": "Toneshifterz",
-          "url": "https://hardstyle.com/en/tracks/06aa6e53-3a73-44c1-8282-ec90ff85eb2b/the-power-is-ours",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
           "rank": 54,
-          "title": "Keep Playing",
-          "artist": "Detailed",
-          "url": "https://hardstyle.com/en/tracks/70693e25-bdcc-4e81-bd2b-42586ebf20ba/keep-playing",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 55,
-          "title": "Come As One",
-          "artist": "Brennan Heart, Jonathan Mendelsohn",
-          "url": "https://hardstyle.com/en/tracks/8f3718dd-19dd-4b5e-a567-b53952febbd3/come-as-one",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": null,
-          "newEntry": false
-        },
-        {
-          "rank": 56,
           "title": "Showdown",
           "artist": "D-Charged, Synthsoldier",
           "url": "https://hardstyle.com/en/tracks/e716aff2-339a-4662-a5b9-4388fe12db4b/showdown",
@@ -740,27 +720,17 @@
           "newEntry": false
         },
         {
-          "rank": 57,
-          "title": "BLACKLISTED",
-          "artist": "Unresolved",
-          "url": "https://hardstyle.com/en/tracks/21ac0fe8-143b-4776-9622-3bf1ef6d3a6d/blacklisted",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 58,
-          "title": "OLDSKOOL",
+          "rank": 55,
+          "title": "RUNNIN&#039;",
           "artist": "Revelation",
-          "url": "https://hardstyle.com/en/tracks/25b2e8e6-b408-4dd4-9d49-6d3fa55bef52/oldskool",
+          "url": "https://hardstyle.com/en/tracks/ee154f4d-da75-4456-8777-612d11755232/runnin",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
           "newEntry": false
         },
         {
-          "rank": 59,
+          "rank": 56,
           "title": "Against The World",
           "artist": "Rejecta, Adaro, Drean",
           "url": "https://hardstyle.com/en/tracks/fe620bbc-3b34-4e1f-b626-c14fa447ebd6/against-the-world",
@@ -770,17 +740,27 @@
           "newEntry": false
         },
         {
-          "rank": 60,
-          "title": "Expand & Evolve (Spoontech Society 2026 Anthem)",
-          "artist": "Vasto, Faceless, The Smiler, Iris Goes, MC Robs",
-          "url": "https://hardstyle.com/en/tracks/23cfbd8a-2f6d-4318-9a5d-19983245e1d3/expand-evolve-spoontech-society-2026-anthem",
+          "rank": 57,
+          "title": "The Power Is Ours",
+          "artist": "Toneshifterz",
+          "url": "https://hardstyle.com/en/tracks/06aa6e53-3a73-44c1-8282-ec90ff85eb2b/the-power-is-ours",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Original Mix",
+          "mix": "Extended Mix",
           "newEntry": false
         },
         {
-          "rank": 61,
+          "rank": 58,
+          "title": "Come As One",
+          "artist": "Brennan Heart, Jonathan Mendelsohn",
+          "url": "https://hardstyle.com/en/tracks/8f3718dd-19dd-4b5e-a567-b53952febbd3/come-as-one",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": null,
+          "newEntry": false
+        },
+        {
+          "rank": 59,
           "title": "MAKE HER LOSE IT",
           "artist": "Onyx",
           "url": "https://hardstyle.com/en/tracks/69928881-d07b-4ee5-bd31-3f85d550ea72/make-her-lose-it",
@@ -790,30 +770,50 @@
           "newEntry": false
         },
         {
-          "rank": 62,
+          "rank": 60,
           "title": "WATCH ME (Live Edit)",
           "artist": "Sanctuary",
           "url": "https://hardstyle.com/en/tracks/435e5e39-9359-4e62-9fb8-09d0bfc047a3/watch-me-live-edit",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
-          "newEntry": true
+          "newEntry": false
         },
         {
-          "rank": 63,
-          "title": "KICKPONG",
-          "artist": "The Saints",
-          "url": "https://hardstyle.com/en/tracks/63f836f7-55c1-47d8-b4b5-c7dec12749a3/kickpong",
+          "rank": 61,
+          "title": "Turn Up The Rave",
+          "artist": "Hysta, Advanced Dealer",
+          "url": "https://hardstyle.com/en/tracks/40bda8a2-60eb-4b5d-96f8-f01b37a6bad2/turn-up-the-rave",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
-          "newEntry": true
+          "newEntry": false
+        },
+        {
+          "rank": 62,
+          "title": "OLDSKOOL",
+          "artist": "Revelation",
+          "url": "https://hardstyle.com/en/tracks/25b2e8e6-b408-4dd4-9d49-6d3fa55bef52/oldskool",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 63,
+          "title": "BLACKLISTED",
+          "artist": "Unresolved",
+          "url": "https://hardstyle.com/en/tracks/21ac0fe8-143b-4776-9622-3bf1ef6d3a6d/blacklisted",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
         },
         {
           "rank": 64,
-          "title": "Fallen Soldier",
-          "artist": "Detailed",
-          "url": "https://hardstyle.com/en/tracks/de021cfb-68dd-4085-afac-4d3a6bab8186/fallen-soldier",
+          "title": "KICKPONG",
+          "artist": "The Saints",
+          "url": "https://hardstyle.com/en/tracks/63f836f7-55c1-47d8-b4b5-c7dec12749a3/kickpong",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -821,9 +821,9 @@
         },
         {
           "rank": 65,
-          "title": "DREAMING",
-          "artist": "Mutilator",
-          "url": "https://hardstyle.com/en/tracks/7381b1a5-5844-41e3-8d9f-afd35f07f12b/dreaming",
+          "title": "Que Rico",
+          "artist": "Galactixx, Zany",
+          "url": "https://hardstyle.com/en/tracks/d5511e11-9f83-469b-a92c-34723d6eb50c/que-rico",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -831,9 +831,9 @@
         },
         {
           "rank": 66,
-          "title": "Turn Up The Rave",
-          "artist": "Hysta, Advanced Dealer",
-          "url": "https://hardstyle.com/en/tracks/40bda8a2-60eb-4b5d-96f8-f01b37a6bad2/turn-up-the-rave",
+          "title": "DREAMING",
+          "artist": "Mutilator",
+          "url": "https://hardstyle.com/en/tracks/7381b1a5-5844-41e3-8d9f-afd35f07f12b/dreaming",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -851,16 +851,36 @@
         },
         {
           "rank": 68,
-          "title": "Heatwaves",
-          "artist": "Invaderz, Cardination, MC Pez",
-          "url": "https://hardstyle.com/en/tracks/546852e1-30cc-4aef-906d-141f2bde907a/heatwaves",
+          "title": "Expand & Evolve (Spoontech Society 2026 Anthem)",
+          "artist": "Vasto, Faceless, The Smiler, Iris Goes, MC Robs",
+          "url": "https://hardstyle.com/en/tracks/23cfbd8a-2f6d-4318-9a5d-19983245e1d3/expand-evolve-spoontech-society-2026-anthem",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Original Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 69,
+          "title": "SHADOW INTEGRATION",
+          "artist": "Genox",
+          "url": "https://hardstyle.com/en/tracks/ecd1968a-7935-4374-830c-66e5f720e67c/shadow-integration",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
           "newEntry": false
         },
         {
-          "rank": 69,
+          "rank": 70,
+          "title": "CONCRETE & PULSE",
+          "artist": "NOCTURNAL",
+          "url": "https://hardstyle.com/en/tracks/11293da0-2491-4b68-97c9-7f0f75918a4b/concrete-pulse",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 71,
           "title": "The Rebellion",
           "artist": "Anderex",
           "url": "https://hardstyle.com/en/tracks/e544234a-0208-42b8-bdce-5c6791b19e26/the-rebellion",
@@ -870,30 +890,10 @@
           "newEntry": false
         },
         {
-          "rank": 70,
-          "title": "Que Rico",
-          "artist": "Galactixx, Zany",
-          "url": "https://hardstyle.com/en/tracks/d5511e11-9f83-469b-a92c-34723d6eb50c/que-rico",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 71,
-          "title": "LIKE THAT",
-          "artist": "The Purge, GLDY LX",
-          "url": "https://hardstyle.com/en/tracks/0d3fcbb8-adb0-4f0f-95b2-c820b7753160/like-that",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
           "rank": 72,
-          "title": "SHADOW INTEGRATION",
-          "artist": "Genox",
-          "url": "https://hardstyle.com/en/tracks/ecd1968a-7935-4374-830c-66e5f720e67c/shadow-integration",
+          "title": "Fallen Soldier",
+          "artist": "Detailed",
+          "url": "https://hardstyle.com/en/tracks/de021cfb-68dd-4085-afac-4d3a6bab8186/fallen-soldier",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -911,9 +911,9 @@
         },
         {
           "rank": 74,
-          "title": "CONCRETE & PULSE",
-          "artist": "NOCTURNAL",
-          "url": "https://hardstyle.com/en/tracks/11293da0-2491-4b68-97c9-7f0f75918a4b/concrete-pulse",
+          "title": "ONLY BEEN YOU",
+          "artist": "Sparkz",
+          "url": "https://hardstyle.com/en/tracks/2cb278e4-a908-4714-84ef-a690ab0714b7/only-been-you",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -921,9 +921,9 @@
         },
         {
           "rank": 75,
-          "title": "ONLY BEEN YOU",
-          "artist": "Sparkz",
-          "url": "https://hardstyle.com/en/tracks/2cb278e4-a908-4714-84ef-a690ab0714b7/only-been-you",
+          "title": "LIKE THAT",
+          "artist": "The Purge, GLDY LX",
+          "url": "https://hardstyle.com/en/tracks/0d3fcbb8-adb0-4f0f-95b2-c820b7753160/like-that",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -941,9 +941,9 @@
         },
         {
           "rank": 77,
-          "title": "Nothing Feels The Same",
-          "artist": "Level One, Nightcraft",
-          "url": "https://hardstyle.com/en/tracks/8e9a4341-507e-4fc2-a825-a033e3cf9e7d/nothing-feels-the-same",
+          "title": "Heatwaves",
+          "artist": "Invaderz, Cardination, MC Pez",
+          "url": "https://hardstyle.com/en/tracks/546852e1-30cc-4aef-906d-141f2bde907a/heatwaves",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -951,26 +951,16 @@
         },
         {
           "rank": 78,
-          "title": "Forever Gunz",
-          "artist": "Gunz For Hire",
-          "url": "https://hardstyle.com/en/tracks/d6403f75-9f9a-4309-911e-113d8afe59da/forever-gunz",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended 15 Years OST",
-          "newEntry": false
-        },
-        {
-          "rank": 79,
           "title": "Rock the Place",
           "artist": "The R3belz",
           "url": "https://hardstyle.com/en/tracks/56382ce9-7d89-4623-8ab7-c3a083437892/rock-the-place",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
-          "newEntry": true
+          "newEntry": false
         },
         {
-          "rank": 80,
+          "rank": 79,
           "title": "Fake Smile",
           "artist": "Spitfire",
           "url": "https://hardstyle.com/en/tracks/0ccbb514-11bc-48fa-b6b0-cbe92afeb994/fake-smile",
@@ -980,37 +970,27 @@
           "newEntry": false
         },
         {
-          "rank": 81,
-          "title": "This Feeling",
-          "artist": "Da Tweekaz, Rebelion",
-          "url": "https://hardstyle.com/en/tracks/2a8ba26b-7ce3-4f50-a991-0fd707084f4c/this-feeling",
+          "rank": 80,
+          "title": "Nothing Feels The Same",
+          "artist": "Level One, Nightcraft",
+          "url": "https://hardstyle.com/en/tracks/8e9a4341-507e-4fc2-a825-a033e3cf9e7d/nothing-feels-the-same",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 81,
+          "title": "Forever Gunz",
+          "artist": "Gunz For Hire",
+          "url": "https://hardstyle.com/en/tracks/d6403f75-9f9a-4309-911e-113d8afe59da/forever-gunz",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended 15 Years OST",
           "newEntry": false
         },
         {
           "rank": 82,
-          "title": "Fiction Within",
-          "artist": "Ecstatic",
-          "url": "https://hardstyle.com/en/tracks/492882fe-6615-4e60-b390-e4a0f5ae8055/fiction-within",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 83,
-          "title": "POISON IN MY BODY",
-          "artist": "Kruelty, Vieze Asbak",
-          "url": "https://hardstyle.com/en/tracks/2afcb090-634c-4146-b890-f1bad85a1361/poison-in-my-body",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
-        },
-        {
-          "rank": 84,
           "title": "F*ck Up The Club",
           "artist": "Detailed",
           "url": "https://hardstyle.com/en/tracks/93b1b59d-5919-4a24-a8a2-495f793be2a5/f-ck-up-the-club",
@@ -1020,10 +1000,30 @@
           "newEntry": false
         },
         {
+          "rank": 83,
+          "title": "This Feeling",
+          "artist": "Da Tweekaz, Rebelion",
+          "url": "https://hardstyle.com/en/tracks/2a8ba26b-7ce3-4f50-a991-0fd707084f4c/this-feeling",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 84,
+          "title": "Fiction Within",
+          "artist": "Ecstatic",
+          "url": "https://hardstyle.com/en/tracks/492882fe-6615-4e60-b390-e4a0f5ae8055/fiction-within",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
           "rank": 85,
-          "title": "Embers",
-          "artist": "D-Block & S-te-Fan",
-          "url": "https://hardstyle.com/en/tracks/3e336efe-80c3-445e-b084-1233f760223d/embers",
+          "title": "POISON IN MY BODY",
+          "artist": "Kruelty, Vieze Asbak",
+          "url": "https://hardstyle.com/en/tracks/2afcb090-634c-4146-b890-f1bad85a1361/poison-in-my-body",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
@@ -1041,13 +1041,13 @@
         },
         {
           "rank": 87,
-          "title": "Why We Fight",
-          "artist": "Elevation, Unmute",
-          "url": "https://hardstyle.com/en/tracks/b45c5286-c87e-40b8-8b3d-b81fe566900f/why-we-fight",
+          "title": "Embers",
+          "artist": "D-Block & S-te-Fan",
+          "url": "https://hardstyle.com/en/tracks/3e336efe-80c3-445e-b084-1233f760223d/embers",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Original Mix",
-          "newEntry": true
+          "mix": "Extended Mix",
+          "newEntry": false
         },
         {
           "rank": 88,
@@ -1057,37 +1057,37 @@
           "released": null,
           "genre": "Hardstyle",
           "mix": "Extended Mix",
-          "newEntry": true
+          "newEntry": false
         },
         {
           "rank": 89,
+          "title": "Why We Fight",
+          "artist": "Elevation, Unmute",
+          "url": "https://hardstyle.com/en/tracks/b45c5286-c87e-40b8-8b3d-b81fe566900f/why-we-fight",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Original Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 90,
           "title": "You Broke Me",
           "artist": "Harde Kwark",
           "url": "https://hardstyle.com/en/tracks/faaee01f-e2f8-4fd8-a66b-e218b3ec9a30/you-broke-me",
           "released": null,
           "genre": "Hardstyle",
           "mix": null,
-          "newEntry": true
-        },
-        {
-          "rank": 90,
-          "title": "POUNDING DANCE MUSIC",
-          "artist": "Lowriderz",
-          "url": "https://hardstyle.com/en/tracks/08ee216d-7cc3-4d38-b4df-8af622679917/pounding-dance-music",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Extended Mix",
           "newEntry": false
         },
         {
           "rank": 91,
-          "title": "Heart Of A Dragon",
-          "artist": "Ran-D, Brennan Heart, Floor Jansen",
-          "url": "https://hardstyle.com/en/tracks/b467175d-91fb-4efd-8f76-63fbd3a5ae5a/heart-of-a-dragon",
+          "title": "Knockout 2026 Tool",
+          "artist": "Aversion",
+          "url": "https://hardstyle.com/en/tracks/02efdfde-3f11-43f2-bdf1-d495b45ad0ba/knockout-2026-tool",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
+          "mix": null,
+          "newEntry": true
         },
         {
           "rank": 92,
@@ -1101,6 +1101,26 @@
         },
         {
           "rank": 93,
+          "title": "Heart Of A Dragon",
+          "artist": "Ran-D, Brennan Heart, Floor Jansen",
+          "url": "https://hardstyle.com/en/tracks/b467175d-91fb-4efd-8f76-63fbd3a5ae5a/heart-of-a-dragon",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 94,
+          "title": "POUNDING DANCE MUSIC",
+          "artist": "Lowriderz",
+          "url": "https://hardstyle.com/en/tracks/08ee216d-7cc3-4d38-b4df-8af622679917/pounding-dance-music",
+          "released": null,
+          "genre": "Hardstyle",
+          "mix": "Extended Mix",
+          "newEntry": false
+        },
+        {
+          "rank": 95,
           "title": "Dragostea din tei (The Saints Remix)",
           "artist": "O-zone, The Saints",
           "url": "https://hardstyle.com/en/tracks/62812ae9-efaa-4c1f-8848-5a783f9aa570/dragostea-din-tei-the-saints-remix",
@@ -1110,30 +1130,10 @@
           "newEntry": false
         },
         {
-          "rank": 94,
-          "title": "THE_PROTOCOL",
-          "artist": "Vasto",
-          "url": "https://hardstyle.com/en/tracks/305a4776-0ad9-41ef-a965-f1aef72e3088/the-protocol",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Original Mix",
-          "newEntry": true
-        },
-        {
-          "rank": 95,
-          "title": "ACCESS_DENIED",
-          "artist": "Vasto",
-          "url": "https://hardstyle.com/en/tracks/55d33319-7581-48f5-a53a-31e2c682bf2e/access-denied",
-          "released": null,
-          "genre": "Hardstyle",
-          "mix": "Original Mix",
-          "newEntry": true
-        },
-        {
           "rank": 96,
-          "title": "PROGRAM_CONFUSION",
-          "artist": "Vasto",
-          "url": "https://hardstyle.com/en/tracks/6a620b94-c47e-4c1d-bd17-bc79c074352c/program-confusion",
+          "title": "Resurrexion",
+          "artist": "Radical Redemption",
+          "url": "https://hardstyle.com/en/tracks/e8abde6a-8b6f-4067-ad53-b31072762e9b/resurrexion",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Original Mix",
@@ -1141,19 +1141,19 @@
         },
         {
           "rank": 97,
-          "title": "CYBER_CRIME",
-          "artist": "Vasto",
-          "url": "https://hardstyle.com/en/tracks/3c9b6e44-d2cf-459a-b3e2-28c9aafe422b/cyber-crime",
+          "title": "Modulated Mayhem",
+          "artist": "Radical Redemption",
+          "url": "https://hardstyle.com/en/tracks/ea1d2d9f-3bef-4b0c-b9a2-9faef80e2ed3/modulated-mayhem",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Original Mix",
+          "mix": null,
           "newEntry": true
         },
         {
           "rank": 98,
-          "title": "SHUTTING_DOWN",
-          "artist": "Vasto",
-          "url": "https://hardstyle.com/en/tracks/b59ff974-0ec9-4e6c-873b-624e75398384/shutting-down",
+          "title": "Turn it Up",
+          "artist": "Radical Redemption",
+          "url": "https://hardstyle.com/en/tracks/f0dcf329-e472-4437-be4d-dee8b858714f/turn-it-up",
           "released": null,
           "genre": "Hardstyle",
           "mix": "Original Mix",
@@ -1161,23 +1161,23 @@
         },
         {
           "rank": 99,
-          "title": "ANYONE",
-          "artist": "Dejection",
-          "url": "https://hardstyle.com/en/tracks/8b7ba689-a2e6-4135-b1f7-485407426c88/anyone",
+          "title": "Steady & Heavy",
+          "artist": "Radical Redemption",
+          "url": "https://hardstyle.com/en/tracks/e64d96a4-ecda-4d11-95bd-2c1e5ad9e7b8/steady-heavy",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Extended Mix",
-          "newEntry": false
+          "mix": "Original Mix",
+          "newEntry": true
         },
         {
           "rank": 100,
-          "title": "Discorecord",
-          "artist": "Frontliner",
-          "url": "https://hardstyle.com/en/tracks/18ac8e61-5d90-4dcc-90a1-1e4dfb30af8f/discorecord",
+          "title": "I&#039;m the Creator",
+          "artist": "Minus Militia",
+          "url": "https://hardstyle.com/en/tracks/a6b89af0-9364-4e98-9b84-42f9b345e053/i-m-the-creator",
           "released": null,
           "genre": "Hardstyle",
-          "mix": "Extended Galactixx Remix",
-          "newEntry": false
+          "mix": "Original Mix",
+          "newEntry": true
         }
       ]
     }

@@ -1,17 +1,80 @@
 {
-  "checkedAt": "2026-12-28T17:36:53.645Z",
+  "checkedAt": "2026-12-29T08:57:35.213Z",
+  "allSourcesFailed": false,
   "results": [
     {
       "source": "MuusikaPlaneet",
-      "ok": false,
-      "fetchOk": false,
+      "ok": true,
+      "fetchOk": true,
+      "fetchStatus": "complete",
       "freshness": {
-        "latestRelease": "2026-12-04",
-        "newTracks": 0,
+        "latestRelease": "2026-12-23",
+        "newTracks": 65,
         "ageDays": 6,
         "stale": false
       },
-      "error": "Fetch or parsing failed; previous data retained"
+      "coverage": [
+        {
+          "month": 1,
+          "ok": true,
+          "tracks": 114
+        },
+        {
+          "month": 2,
+          "ok": true,
+          "tracks": 79
+        },
+        {
+          "month": 3,
+          "ok": true,
+          "tracks": 122
+        },
+        {
+          "month": 4,
+          "ok": true,
+          "tracks": 108
+        },
+        {
+          "month": 5,
+          "ok": true,
+          "tracks": 152
+        },
+        {
+          "month": 6,
+          "ok": true,
+          "tracks": 125
+        },
+        {
+          "month": 7,
+          "ok": true,
+          "tracks": 91
+        },
+        {
+          "month": 8,
+          "ok": true,
+          "tracks": 111
+        },
+        {
+          "month": 9,
+          "ok": true,
+          "tracks": 110
+        },
+        {
+          "month": 10,
+          "ok": true,
+          "tracks": 137
+        },
+        {
+          "month": 11,
+          "ok": true,
+          "tracks": 142
+        },
+        {
+          "month": 12,
+          "ok": true,
+          "tracks": 78
+        }
+      ]
     },
     {
       "source": "House",

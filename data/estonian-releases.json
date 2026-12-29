@@ -1,14 +1,754 @@
 {
   "year": 2026,
-  "checkedAt": "2026-12-10T07:44:56.813Z",
+  "checkedAt": "2026-12-29T08:57:33.335Z",
   "sources": [
-    "https://muusikaplaneet.ee/muusika-2026/",
     "https://muusikaplaneet.ee/muusika-2026/",
     "https://muusikaplaneet.ee/muusika2026/",
     "https://muusikaplaneet.ee/muusika2026/osa2/",
     "https://muusikaplaneet.ee/muusika2026/osa3/"
   ],
   "tracks": [
+    {
+      "title": "Christmas is in the air",
+      "artist": "Mo Special",
+      "released": "2026-12-23",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "z3z2mW9VUeI",
+        "url": "https://www.youtube.com/watch?v=z3z2mW9VUeI"
+      }
+    },
+    {
+      "title": "Öösel kell 2",
+      "artist": "Urmo Kütismaa",
+      "released": "2026-12-23",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "QiW8QJe2ZWQ",
+        "url": "https://www.youtube.com/watch?v=QiW8QJe2ZWQ"
+      }
+    },
+    {
+      "title": "Mustade tähtede valguses",
+      "artist": "BESTIA",
+      "released": "2026-12-22",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "GvCL1LNJqeY",
+        "url": "https://www.youtube.com/watch?v=GvCL1LNJqeY"
+      }
+    },
+    {
+      "title": "Oli öö",
+      "artist": "Triin Anni (BRIGHTY)",
+      "released": "2026-12-22",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "IKLI2vsXIGg",
+        "url": "https://www.youtube.com/watch?v=IKLI2vsXIGg"
+      }
+    },
+    {
+      "title": "Sa pole üldse kaugel",
+      "artist": "Timo Lige",
+      "released": "2026-12-21",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "WhKgoqxhf3g",
+        "url": "https://www.youtube.com/watch?v=WhKgoqxhf3g"
+      }
+    },
+    {
+      "title": "Põgenevad unenäod (Dance Remix)",
+      "artist": "Sirje ja Rein Kurg",
+      "released": "2026-12-21",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "BgAYRq-BM1s",
+        "url": "https://www.youtube.com/watch?v=BgAYRq-BM1s"
+      }
+    },
+    {
+      "title": "Last Step",
+      "artist": "stendrum",
+      "released": "2026-12-20",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "3lI2-abNptw",
+        "url": "https://www.youtube.com/watch?v=3lI2-abNptw"
+      }
+    },
+    {
+      "title": "Ses valges imede öös",
+      "artist": "Merike Susi",
+      "released": "2026-12-20",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "mPQlnwfZr7k",
+        "url": "https://www.youtube.com/watch?v=mPQlnwfZr7k"
+      }
+    },
+    {
+      "title": "Kipõ-kipõ” - jõuluversioon/christmas edit",
+      "artist": "Zetod feat. hellika",
+      "released": "2026-12-19",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "QI-PwfhLbws",
+        "url": "https://www.youtube.com/watch?v=QI-PwfhLbws"
+      }
+    },
+    {
+      "title": "Meil on aega",
+      "artist": "Synne Valtri",
+      "released": "2026-12-18",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "spotify",
+        "type": "track",
+        "id": "0zTftgMCN4gfJR0LT3xbrB",
+        "url": "https://open.spotify.com/track/0zTftgMCN4gfJR0LT3xbrB"
+      }
+    },
+    {
+      "title": "Kalmuaiapühä",
+      "artist": "Mari Kalkun",
+      "released": "2026-12-18",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "8kCwr2l_dmA",
+        "url": "https://www.youtube.com/watch?v=8kCwr2l_dmA"
+      }
+    },
+    {
+      "title": "Promises",
+      "artist": "KEYA",
+      "released": "2026-12-18",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "ZfwQACMmco0",
+        "url": "https://www.youtube.com/watch?v=ZfwQACMmco0"
+      }
+    },
+    {
+      "title": "Mis oleks jõulud",
+      "artist": "Ingmar",
+      "released": "2026-12-18",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "9R8nhpr6Eo0",
+        "url": "https://www.youtube.com/watch?v=9R8nhpr6Eo0"
+      }
+    },
+    {
+      "title": "OHTLIK LEND",
+      "artist": "RV feat. BAD ART & SÕPRUSE PUIESTEE",
+      "released": "2026-12-18",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "FQYBXbiQScs",
+        "url": "https://www.youtube.com/watch?v=FQYBXbiQScs"
+      }
+    },
+    {
+      "title": "Homme tuleb alati",
+      "artist": "Katri Kade",
+      "released": "2026-12-18",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "q7nEcr465mQ",
+        "url": "https://www.youtube.com/watch?v=q7nEcr465mQ"
+      }
+    },
+    {
+      "title": "A HEART STILL HOPES",
+      "artist": "Berg",
+      "released": "2026-12-18",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "jRrhd8ekDn8",
+        "url": "https://www.youtube.com/watch?v=jRrhd8ekDn8"
+      }
+    },
+    {
+      "title": "Uut algust näen",
+      "artist": "Kurjad Plaanid",
+      "released": "2026-12-18",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "zs3mLA3tZXA",
+        "url": "https://www.youtube.com/watch?v=zs3mLA3tZXA"
+      }
+    },
+    {
+      "title": "Loco-Loco",
+      "artist": "Hunt",
+      "released": "2026-12-17",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "nR147aAY79A",
+        "url": "https://www.youtube.com/watch?v=nR147aAY79A"
+      }
+    },
+    {
+      "title": "Öökõnd (Epp Maria. Elu maalides Original Motion Picture Soundtrack)",
+      "artist": "Mick Pedaja",
+      "released": "2026-12-17",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "S7bn5-fHCY8",
+        "url": "https://www.youtube.com/watch?v=S7bn5-fHCY8"
+      }
+    },
+    {
+      "title": "vaarikamoos",
+      "artist": "Las Joonas",
+      "released": "2026-12-17",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "spotify",
+        "type": "album",
+        "id": "6qCmTzrH8NfTMgswqhW6BW",
+        "url": "https://open.spotify.com/album/6qCmTzrH8NfTMgswqhW6BW"
+      }
+    },
+    {
+      "title": "Mina ja meri (Remix)",
+      "artist": "RÜÜT & Maris Pihlap",
+      "released": "2026-12-16",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "tzoFJim3gZI",
+        "url": "https://www.youtube.com/watch?v=tzoFJim3gZI"
+      }
+    },
+    {
+      "title": "Vabadus",
+      "artist": "KÜTE",
+      "released": "2026-12-16",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "BgHKt2FWirA",
+        "url": "https://www.youtube.com/watch?v=BgHKt2FWirA"
+      }
+    },
+    {
+      "title": "Ma olen vaba lind",
+      "artist": "VivaLaVita",
+      "released": "2026-12-16",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "QnaSw90UuwY",
+        "url": "https://www.youtube.com/watch?v=QnaSw90UuwY"
+      }
+    },
+    {
+      "title": "Soojad jõulud",
+      "artist": "Ivi Rausi, Raun Juurikas feat. Daniel Herskedal",
+      "released": "2026-12-16",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "gVSaybrKIjU",
+        "url": "https://www.youtube.com/watch?v=gVSaybrKIjU"
+      }
+    },
+    {
+      "title": "Muusikale (akustiline)",
+      "artist": "Trobikond",
+      "released": "2026-12-15",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "hVnf97lXTY8",
+        "url": "https://www.youtube.com/watch?v=hVnf97lXTY8"
+      }
+    },
+    {
+      "title": "Varjude ees",
+      "artist": "NERVIS",
+      "released": "2026-12-14",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "PmlO3dmm654",
+        "url": "https://www.youtube.com/watch?v=PmlO3dmm654"
+      }
+    },
+    {
+      "title": "Teil head soovin ma (Feliz Navidad)",
+      "artist": "Jaak Linnas",
+      "released": "2026-12-13",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "MwVHwL8xFqw",
+        "url": "https://www.youtube.com/watch?v=MwVHwL8xFqw"
+      }
+    },
+    {
+      "title": "Ehapuna",
+      "artist": "Emma Loreen Pajula",
+      "released": "2026-12-13",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "hagy82nvVWI",
+        "url": "https://www.youtube.com/watch?v=hagy82nvVWI"
+      }
+    },
+    {
+      "title": "Hea illusioon",
+      "artist": "Tarja ja Alen Veziko",
+      "released": "2026-12-12",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "_yw4rEUyXfI",
+        "url": "https://www.youtube.com/watch?v=_yw4rEUyXfI"
+      }
+    },
+    {
+      "title": "REHELEKUTSE",
+      "artist": "HELIKOND x JÜRI POOTSMANN",
+      "released": "2026-12-12",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "2qDboQx-7KA",
+        "url": "https://www.youtube.com/watch?v=2qDboQx-7KA"
+      }
+    },
+    {
+      "title": "Kaunis kink",
+      "artist": "Karmo Toome",
+      "released": "2026-12-11",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "rgAz8Kuc55o",
+        "url": "https://www.youtube.com/watch?v=rgAz8Kuc55o"
+      }
+    },
+    {
+      "title": "Kolm",
+      "artist": "AG",
+      "released": "2026-12-11",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "uHNRi_PnUVI",
+        "url": "https://www.youtube.com/watch?v=uHNRi_PnUVI"
+      }
+    },
+    {
+      "title": "Gettin Better",
+      "artist": "stendrum",
+      "released": "2026-12-11",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "YLd57eMBVgI",
+        "url": "https://www.youtube.com/watch?v=YLd57eMBVgI"
+      }
+    },
+    {
+      "title": "Valmimatu",
+      "artist": "MACI",
+      "released": "2026-12-11",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "ZtrCFbrD1D4",
+        "url": "https://www.youtube.com/watch?v=ZtrCFbrD1D4"
+      }
+    },
+    {
+      "title": "Tulejää",
+      "artist": "Pološywa",
+      "released": "2026-12-11",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "f4nG89YQZMw",
+        "url": "https://www.youtube.com/watch?v=f4nG89YQZMw"
+      }
+    },
+    {
+      "title": "Peaceful Mind",
+      "artist": "Berg",
+      "released": "2026-12-10",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "zB1xOJhQ83A",
+        "url": "https://www.youtube.com/watch?v=zB1xOJhQ83A"
+      }
+    },
+    {
+      "title": "ELADOMAPEAS",
+      "artist": "BLÄNK DOKUMENT FEAT. RAUL",
+      "released": "2026-12-10",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "3GtCKYsWDA4",
+        "url": "https://www.youtube.com/watch?v=3GtCKYsWDA4"
+      }
+    },
+    {
+      "title": "kuuldus",
+      "artist": "35maffia x kenneth",
+      "released": "2026-12-10",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "CGZWE1qyTy4",
+        "url": "https://www.youtube.com/watch?v=CGZWE1qyTy4"
+      }
+    },
+    {
+      "title": "Õige punk",
+      "artist": "Tabloited",
+      "released": "2026-12-10",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "w2giMUqJlKg",
+        "url": "https://www.youtube.com/watch?v=w2giMUqJlKg"
+      }
+    },
+    {
+      "title": "Meid on kaks",
+      "artist": "MC Sammal & Don Nuki",
+      "released": "2026-12-10",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "sMhHUQDm9sA",
+        "url": "https://www.youtube.com/watch?v=sMhHUQDm9sA"
+      }
+    },
+    {
+      "title": "Tahan Sind (Dance Schlager Remix)",
+      "artist": "Üllar Jörberg",
+      "released": "2026-12-10",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "QtMJK9Wc-zU",
+        "url": "https://www.youtube.com/watch?v=QtMJK9Wc-zU"
+      }
+    },
+    {
+      "title": "When the Light",
+      "artist": "Alonette",
+      "released": "2026-12-09",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "ng8r1BZPQmw",
+        "url": "https://www.youtube.com/watch?v=ng8r1BZPQmw"
+      }
+    },
+    {
+      "title": "Ema isa jõulusoov",
+      "artist": "Toomas Anni",
+      "released": "2026-12-09",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "A8rGMHgkS7I",
+        "url": "https://www.youtube.com/watch?v=A8rGMHgkS7I"
+      }
+    },
+    {
+      "title": "Jõulumälestus",
+      "artist": "Johanna Randmann X BonZoo Laululapsed",
+      "released": "2026-12-09",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "R16bFO7zE6Q",
+        "url": "https://www.youtube.com/watch?v=R16bFO7zE6Q"
+      }
+    },
+    {
+      "title": "A partridge in a pear tree",
+      "artist": "Mo Special",
+      "released": "2026-12-09",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "FludtyBL8No",
+        "url": "https://www.youtube.com/watch?v=FludtyBL8No"
+      }
+    },
+    {
+      "title": "Soovin Sulle häid jõule",
+      "artist": "VivaLaVita",
+      "released": "2026-12-09",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "QUlkRsO4x5M",
+        "url": "https://www.youtube.com/watch?v=QUlkRsO4x5M"
+      }
+    },
+    {
+      "title": "Slow",
+      "artist": "YASMYN",
+      "released": "2026-12-09",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "g5Hur6psT-A",
+        "url": "https://www.youtube.com/watch?v=g5Hur6psT-A"
+      }
+    },
+    {
+      "title": "Y U GOTTA",
+      "artist": "ELLIP",
+      "released": "2026-12-09",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "eHBvQ0cOcSQ",
+        "url": "https://www.youtube.com/watch?v=eHBvQ0cOcSQ"
+      }
+    },
+    {
+      "title": "Jõulud nagu enne",
+      "artist": "Uudo Sepp",
+      "released": "2026-12-09",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "xI2gh-SGnTI",
+        "url": "https://www.youtube.com/watch?v=xI2gh-SGnTI"
+      }
+    },
+    {
+      "title": "Gone Die",
+      "artist": "stendrum",
+      "released": "2026-12-07",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "AUHMkV-E1u0",
+        "url": "https://www.youtube.com/watch?v=AUHMkV-E1u0"
+      }
+    },
+    {
+      "title": "Jõulusoov",
+      "artist": "Mari-Liis",
+      "released": "2026-12-07",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "_WIzRdsa1bw",
+        "url": "https://www.youtube.com/watch?v=_WIzRdsa1bw"
+      }
+    },
+    {
+      "title": "Vana maja",
+      "artist": "Märten Männiste",
+      "released": "2026-12-06",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "DRquCM4CH50",
+        "url": "https://www.youtube.com/watch?v=DRquCM4CH50"
+      }
+    },
+    {
+      "title": "El lazo (de mano en mano)",
+      "artist": "Huiabella Fantastica feat. Maria Mayonesa",
+      "released": "2026-12-06",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "pEBETOrVTZo",
+        "url": "https://www.youtube.com/watch?v=pEBETOrVTZo"
+      }
+    },
+    {
+      "title": "Üks õhtu rannal",
+      "artist": "Toomas Anni",
+      "released": "2026-12-06",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "mPaY3MFF198",
+        "url": "https://www.youtube.com/watch?v=mPaY3MFF198"
+      }
+    },
+    {
+      "title": "toru",
+      "artist": "Meelis Mao feat. Jaak Nähud",
+      "released": "2026-12-06",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "d5w2Pmgcg10",
+        "url": "https://www.youtube.com/watch?v=d5w2Pmgcg10"
+      }
+    },
+    {
+      "title": "OLEME NOORED VEEL",
+      "artist": "ARCTIC MADNESS 2",
+      "released": "2026-12-05",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "jMRuSRpGXGo",
+        "url": "https://www.youtube.com/watch?v=jMRuSRpGXGo"
+      }
+    },
+    {
+      "title": "Polamare",
+      "artist": "stendrum",
+      "released": "2026-12-05",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "bR2uYUFiliM",
+        "url": "https://www.youtube.com/watch?v=bR2uYUFiliM"
+      }
+    },
     {
       "title": "Estonias (Live)",
       "artist": "Vaiko Eplik, Kristjan Randalu ja New Wind Jazz Orchestra",
@@ -101,6 +841,45 @@
       }
     },
     {
+      "title": "Hullunud tantsustaar",
+      "artist": "Respekt",
+      "released": "2026-12-04",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "-YyvQdMamZ0",
+        "url": "https://www.youtube.com/watch?v=-YyvQdMamZ0"
+      }
+    },
+    {
+      "title": "Kui kustutad tule",
+      "artist": "Erki Solna",
+      "released": "2026-12-04",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "44D76GRzvts",
+        "url": "https://www.youtube.com/watch?v=44D76GRzvts"
+      }
+    },
+    {
+      "title": "Kaunis kink",
+      "artist": "Karmo Toome",
+      "released": "2026-12-04",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "rgAz8Kuc55o",
+        "url": "https://www.youtube.com/watch?v=rgAz8Kuc55o"
+      }
+    },
+    {
       "title": "CTRL-ALT-DEL",
       "artist": "supervaikne",
       "released": "2026-12-03",
@@ -163,6 +942,19 @@
         "type": "album",
         "id": "7D0PGa8q2UwTO0gEfX7bW5",
         "url": "https://open.spotify.com/album/7D0PGa8q2UwTO0gEfX7bW5"
+      }
+    },
+    {
+      "title": "Pilvedeta päev",
+      "artist": "STEFAN",
+      "released": "2026-12-03",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "wYYp9YaXnjM",
+        "url": "https://www.youtube.com/watch?v=wYYp9YaXnjM"
       }
     },
     {
@@ -592,6 +1384,19 @@
         "type": "album",
         "id": "79d9S3VZP1mgdbeTY7WZlN",
         "url": "https://open.spotify.com/album/79d9S3VZP1mgdbeTY7WZlN"
+      }
+    },
+    {
+      "title": "HUSH HUSH",
+      "artist": "m els x J-Run",
+      "released": "2026-11-27",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "qR3gnaxjKzA",
+        "url": "https://www.youtube.com/watch?v=qR3gnaxjKzA"
       }
     },
     {
@@ -1167,6 +1972,19 @@
       }
     },
     {
+      "title": "kuuldus",
+      "artist": "35maffia x kenneth",
+      "released": "2026-11-20",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "CGZWE1qyTy4",
+        "url": "https://www.youtube.com/watch?v=CGZWE1qyTy4"
+      }
+    },
+    {
       "title": "Üks ainus pilk",
       "artist": "Taivo Sõtš",
       "released": "2026-11-19",
@@ -1385,6 +2203,19 @@
         "type": "video",
         "id": "t9xWfbSjjdc",
         "url": "https://www.youtube.com/watch?v=t9xWfbSjjdc"
+      }
+    },
+    {
+      "title": "Tulen läbi südame",
+      "artist": "Kristjan Sarv",
+      "released": "2026-11-16",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "spotify",
+        "type": "album",
+        "id": "6t41Lojbm6wcKCCFTSSTSb",
+        "url": "https://open.spotify.com/album/6t41Lojbm6wcKCCFTSSTSb"
       }
     },
     {
@@ -2321,6 +3152,19 @@
         "type": "album",
         "id": "25kcEDsj1liPlg0qcJi6FO",
         "url": "https://open.spotify.com/album/25kcEDsj1liPlg0qcJi6FO"
+      }
+    },
+    {
+      "title": "The Game Of Life",
+      "artist": "SUREKOER x ROCKNESS MONSTA",
+      "released": "2026-10-26",
+      "quarter": 4,
+      "source": "https://muusikaplaneet.ee/muusika-2026/",
+      "playback": {
+        "provider": "youtube",
+        "type": "video",
+        "id": "d5uQex1qjtg",
+        "url": "https://www.youtube.com/watch?v=d5uQex1qjtg"
       }
     },
     {
@@ -18640,9 +19484,73 @@
     }
   ],
   "freshness": {
-    "latestRelease": "2026-12-04",
-    "newTracks": 0,
+    "latestRelease": "2026-12-23",
+    "newTracks": 65,
     "ageDays": 6,
     "stale": false
-  }
+  },
+  "lastSuccessfulAt": "2026-12-29T08:57:33.335Z",
+  "fetchStatus": "complete",
+  "coverage": [
+    {
+      "month": 1,
+      "ok": true,
+      "tracks": 114
+    },
+    {
+      "month": 2,
+      "ok": true,
+      "tracks": 79
+    },
+    {
+      "month": 3,
+      "ok": true,
+      "tracks": 122
+    },
+    {
+      "month": 4,
+      "ok": true,
+      "tracks": 108
+    },
+    {
+      "month": 5,
+      "ok": true,
+      "tracks": 152
+    },
+    {
+      "month": 6,
+      "ok": true,
+      "tracks": 125
+    },
+    {
+      "month": 7,
+      "ok": true,
+      "tracks": 91
+    },
+    {
+      "month": 8,
+      "ok": true,
+      "tracks": 111
+    },
+    {
+      "month": 9,
+      "ok": true,
+      "tracks": 110
+    },
+    {
+      "month": 10,
+      "ok": true,
+      "tracks": 137
+    },
+    {
+      "month": 11,
+      "ok": true,
+      "tracks": 142
+    },
+    {
+      "month": 12,
+      "ok": true,
+      "tracks": 78
+    }
+  ]
 }
