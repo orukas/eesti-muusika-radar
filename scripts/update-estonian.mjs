@@ -48,42 +48,91 @@ export function assessFreshness(tracks,previous,today){
  const ageDays=latest?Math.floor((Date.parse(today)-Date.parse(latest))/86400000):null;
  return {latestRelease:latest,newTracks:added,ageDays,stale:ageDays===null||ageDays>14};
 }
-async function get(url){const r=await fetch(url,{signal:AbortSignal.timeout(30000)});if(!r.ok)throw Error('HTTP '+r.status+' '+url);return r;}
-export async function fetchYear(year,monthLimit){
+// A year must be identified by the source's release-list metadata, not
+// by the URL or page title (redirects and error pages can show either).
+function yearPage(html,year){
+ const rootTag=html.match(/<div\b[^>]*\bid="mp-vl"[^>]*>/)?.[0]||'';
+ const modern=rootTag.match(/\bdata-vla="([^"]+)"/)?.[1];
+ const atts=decode(modern||rootTag.match(/\bdata-atts="([^"]+)"/)?.[1]||'');
+ const post=rootTag.match(/\bdata-post="(\d+)"/)?.[1];
+ let settings;
+ try{settings=JSON.parse(atts);}catch{}
+ if(String(settings?.aasta)!==String(year)||(!modern&&!post))throw Error('Unverified year page: '+year);
+ return {modern:!!modern,atts,post,html};
+}
+function monthSection(html,month){
+ return html.match(new RegExp('<section class="mp-vl-kuu" data-kuu="'+month+'"([^>]*)>([\\s\\S]*?)</section>'));
+}
+function monthCount(html,month){
+ const tag=html.match(new RegExp('<[^>]*\\bdata-kuu-tulp="'+month+'"[^>]*>'))?.[0]||'';
+ const songs=tag.match(/data-laul="(\d+)"/)?.[1],albums=tag.match(/data-album="(\d+)"/)?.[1];
+ return songs!==undefined&&albums!==undefined?Number(songs)+Number(albums):null;
+}
+async function get(url,fetcher){
+ const r=await fetcher(url,{signal:AbortSignal.timeout(30000)});
+ if(!r.ok)throw Error('HTTP '+r.status+' '+url);
+ return r;
+}
+export async function fetchYear(year,monthLimit,fetcher=fetch){
  const source='https://muusikaplaneet.ee/muusika-'+year+'/';
- const html=await (await get(source)).text();
- const rootTag=html.match(/<div id="mp-vl"[^>]*>/)?.[0]||'';
- const post=rootTag.match(/data-post="(\d+)"/)?.[1],atts=decode(rootTag.match(/data-atts="([^"]+)"/)?.[1]||'');
- if(!post||String(JSON.parse(atts).aasta)!==String(year))throw Error('Unverified year page: '+source);
- const tracks=[];
- for(let month=1;month<=monthLimit;month++){
-  const section=html.match(new RegExp('<section class="mp-vl-kuu" data-kuu="'+month+'"([^>]*)>([\\s\\S]*?)</section>'));
-  let body=section?.[2]||'';
-  if(!section||section[1].includes('data-laadi')){
-   const url=new URL('https://muusikaplaneet.ee/wp-admin/admin-ajax.php');
-   url.search=new URLSearchParams({action:'mp_vl_kuu',post,kuu:String(month),atts});
-   const j=await (await get(url)).json();
-   if(!j.success||typeof j.data?.[month]!=='string')throw Error('Invalid month response: '+month);
-   body=j.data[month];
-  }
-  const parsed=parseMonth(body,source,year,month);
-  if(!parsed.length&&month<monthLimit)throw Error('No playable tracks in completed month '+month);
-  tracks.push(...parsed);
+ const months=Array.from({length:monthLimit},(_,i)=>i+1);
+ const tracks=[],coverage=[];
+ let page,full,fullError;
+ try{page=yearPage(await (await get(source,fetcher)).text(),year);}
+ catch(e){return {source,tracks,coverage:months.map(month=>({month,ok:false,error:e.message}))};}
+ // New source version loads historical months lazily. Its own public
+ // "all months" fallback returns ordinary verified HTML, no API key.
+ if(page.modern&&months.some(m=>!monthSection(page.html,m)||/\bdata-vlosa\b/.test(monthSection(page.html,m)?.[1]||''))){
+  try{const url=new URL(source);url.searchParams.set('vl_koik','1');full=yearPage(await (await get(url,fetcher)).text(),year);}
+  catch(e){fullError=e.message;}
  }
- if(!tracks.length)throw Error('No playable tracks in year '+year);
- return {source,tracks};
+ for(const month of months){
+  try{
+   let section=monthSection(page.html,month);
+   if(page.modern&&(!section||/\bdata-vlosa\b/.test(section[1]))){
+    section=full&&monthSection(full.html,month);
+    if(!section||/\bdata-vlosa\b/.test(section[1]))throw Error(fullError||'Missing month '+month);
+   }
+   let body=section?.[2]||'';
+   // Old source version uses a separate request per lazy month.
+   if(!page.modern&&(!section||section[1].includes('data-laadi'))){
+    const url=new URL('https://muusikaplaneet.ee/wp-admin/admin-ajax.php');
+    url.search=new URLSearchParams({action:'mp_vl_kuu',post:page.post,kuu:String(month),atts:page.atts});
+    const j=await (await get(url,fetcher)).json();
+    if(!j.success||typeof j.data?.[month]!=='string')throw Error('Invalid month response: '+month);
+    body=j.data[month];
+   }
+   const parsed=parseMonth(body,source,year,month);
+   const count=monthCount(page.html,month);
+   // Valid zero releases is distinct from broken markup or unplayable
+   // rows. A current month may be empty (notably January rollover).
+   if(!parsed.length&&count!==0&&(count!==null||month<monthLimit||/mp-vl-it/.test(body)||!section&&!body))throw Error('No playable tracks in month '+month);
+   tracks.push(...parsed);
+   coverage.push({month,ok:true,tracks:parsed.length});
+  }catch(e){coverage.push({month,ok:false,error:e.message});}
+ }
+ return {source,tracks,coverage};
+}
+export function mergeSnapshot(previous,result,today,checkedAt=new Date().toISOString()){
+ const year=Number(today.slice(0,4));
+ // Preserve all last-good releases (including older years), never delete
+ // a month based on an incomplete or empty response.
+ const tracks=[...new Map([...previous.tracks,...result.tracks].map(t=>[key(t),t])).values()].sort((a,b)=>b.released.localeCompare(a.released));
+ const coverage=result.coverage;
+ const succeeded=coverage.filter(m=>m.ok).length;
+ const fetchStatus=succeeded===coverage.length&&succeeded>0?'complete':succeeded>0?'partial':'failed';
+ const lastSuccessfulAt=fetchStatus==='complete'?checkedAt:(previous.lastSuccessfulAt??(previous.fetchStatus?null:previous.checkedAt));
+ return {...previous,year,checkedAt,lastSuccessfulAt,fetchStatus,coverage,sources:[...new Set([result.source,...(previous.sources||[])])],tracks,freshness:assessFreshness(tracks,previous.tracks,today)};
 }
 async function run(){
  const target=path.join(root,'data/estonian-releases.json');
  const previous=JSON.parse(await fs.readFile(target,'utf8'));
  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Tallinn',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
  const year=Number(today.slice(0,4)),month=Number(today.slice(5,7));
- const {source,tracks}=await fetchYear(year,month);
- const unique=[...new Map([...previous.tracks,...tracks].map(t=>[key(t),t])).values()].sort((a,b)=>b.released.localeCompare(a.released));
- const freshness=assessFreshness(unique,previous.tracks,today);
- const checkedAt=new Date().toISOString();
- await fs.writeFile(target,JSON.stringify({year,checkedAt,sources:[source,...new Set(previous.sources||[])],tracks:unique,freshness},null,2)+'\n');
- console.log(JSON.stringify(freshness));
- try{const r=await fetch('https://muusikaplaneet.ee/feed/',{signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error(r.status);const xml=await r.text();const items=[...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0,6).map(m=>{const field=tag=>plain((m[1].match(new RegExp(`<${tag}>([\\s\\S]*?)<\\/${tag}>`))||[])[1]?.replace(/<!\[CDATA\[|\]\]>/g,'')||'');return {title:field('title'),url:field('link'),date:field('pubDate')};}).filter(x=>x.title&&x.url.startsWith('https://muusikaplaneet.ee/'));if(!items.length)throw Error('No news');await fs.writeFile(path.join(root,'data/news.json'),JSON.stringify({checkedAt,items},null,2)+'\n');}catch(e){console.warn('News snapshot retained:',e.message);}
+ const result=await fetchYear(year,month);
+ const snapshot=mergeSnapshot(previous,result,today);
+ await fs.writeFile(target,JSON.stringify(snapshot,null,2)+'\n');
+ console.log(JSON.stringify({fetchStatus:snapshot.fetchStatus,freshness:snapshot.freshness,coverage:snapshot.coverage}));
+ try{const r=await fetch('https://muusikaplaneet.ee/feed/',{signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error(r.status);const xml=await r.text();const items=[...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0,6).map(m=>{const field=tag=>plain((m[1].match(new RegExp(`<${tag}>([\\s\\S]*?)<\\/${tag}>`))||[])[1]?.replace(/<!\[CDATA\[|\]\]>/g,'')||'');return {title:field('title'),url:field('link'),date:field('pubDate')};}).filter(x=>x.title&&x.url.startsWith('https://muusikaplaneet.ee/'));if(!items.length)throw Error('No news');await fs.writeFile(path.join(root,'data/news.json'),JSON.stringify({checkedAt:snapshot.checkedAt,items},null,2)+'\n');}catch(e){console.warn('News snapshot retained:',e.message);}
 }
 if(process.argv[1]===fileURLToPath(import.meta.url))await run();
